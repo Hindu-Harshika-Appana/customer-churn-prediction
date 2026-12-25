@@ -1,4 +1,7 @@
 # Customer Churn Prediction & Retention Insights
+## Dashboard Preview
+
+![Customer Churn Dashboard](customer-churn-dashboard.png)
 
 ## Project Overview
 Customer churn is a major challenge for subscription-based businesses. This project uses Machine Learning to predict whether a customer is likely to leave a telecommunications service provider.
